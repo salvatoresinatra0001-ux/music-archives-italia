@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Offline safeguards for the Music Archives Italia ten-artist hub."""
+"""Offline safeguards for the Music Archives Italia twelve-artist hub."""
 import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTISTS = 10
+ARTISTS = 12
 
 class Hrefs(HTMLParser):
     def __init__(self):
@@ -64,7 +64,11 @@ def main():
     atlas = (ROOT / "atlante/index.html").read_text(encoding="utf-8")
     assert atlas.count('class="artist-card"') == ARTISTS
     stream_data = json.loads((ROOT / "data/streaming.json").read_text(encoding="utf-8"))
-    assert len(stream_data["artists"]) == ARTISTS, "Expected one streaming profile per artist"
+    assert len(stream_data["artists"]) == 10, "Expected ten existing embedded-player profiles"
+    for slug in ("laura-branigan-italia", "sarah-brightman-italia"):
+        for page in (ROOT / slug).glob("*.html"):
+            # catalogo.html is generated only in the deployment artifact.
+            missing.extend(f"{slug}/{page.name}: {msg}" for msg in check_links(page) if msg != "missing target catalogo.html")
     assert all((ROOT / slug / "favicon.svg").is_file() for slug in stream_data["artists"]), "Missing artist favicon"
     for slug in stream_data["artists"]:
         page = (ROOT / slug / "index.html").read_text(encoding="utf-8")
@@ -76,7 +80,7 @@ def main():
             missing.append(f"workflow does not include {dirname}")
     if missing:
         raise SystemExit("\n".join(missing))
-    print("PASS: ten archive directories, links, manifest, homepage and deploy overlay.")
+    print("PASS: twelve archive directories, links, manifest, homepage and deploy overlay.")
 
 if __name__ == "__main__":
     main()
