@@ -9,9 +9,9 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ("mylene-farmer-italia", "assemblage23-italia", "mesh-italia",
          "sandra-music-italia", "thebirthdaymassacre-italia",
-         "ville-valo-him-heartagram-italia", "laura-branigan-italia", "sarah-brightman-italia")
+         "ville-valo-him-heartagram-italia", "laura-branigan-italia", "sarah-brightman-italia", "lacuna-coil-italia")
 KINDS = {"album", "ep", "single", "compilation", "live", "remix", "other"}
-STATUS = {"verified", "pending"}
+STATUS = {"verified", "pending", "editorial-curated"}
 
 def validate(data):
     assert data["schema_version"] == "1.0", "Unsupported schema version"
@@ -48,7 +48,7 @@ def page(artist):
     for r in sorted(artist["release_records"], key=lambda r: (r["year"], r["title"].casefold())):
         title = html.escape(r["title"])
         kind = html.escape(r["kind"])
-        label = "Documentato" if r["verification"] == "verified" else "Da verificare"
+        label = "Documentato" if r["verification"] == "verified" else ("Selezione editoriale" if r["verification"] == "editorial-curated" else "Da verificare")
         rows.append(f"<tr><td>{r['year']}</td><td>{title}</td><td>{kind}</td><td>{label}</td></tr>")
     table = ("<table><thead><tr><th>Anno</th><th>Titolo</th><th>Tipo</th><th>Stato</th></tr></thead><tbody>" +
              "".join(rows) + "</tbody></table>") if rows else (
