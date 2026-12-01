@@ -9,6 +9,7 @@ on:
       - 'assets/**'
       - 'laura-branigan-italia/**'
       - 'sarah-brightman-italia/**'
+      - 'lacuna-coil-italia/**'
       - 'archivi/**'
       - 'data/**'
       - 'scripts/**'
@@ -66,7 +67,7 @@ jobs:
           from pathlib import Path
           import shutil
           site=Path('_site')
-          folders=['archivi','assets','data','atlante','heartagram-italia','mylene-farmer-italia','assemblage23-italia','mesh-italia','sandra-music-italia','thebirthdaymassacre-italia','ville-valo-him-heartagram-italia','felix-marc-italia','chrom-italia','the-last-dance-italia','rammstein-italia','rammstein-archivio-sonoro','laura-branigan-italia','sarah-brightman-italia']
+          folders=['archivi','assets','data','atlante','heartagram-italia','mylene-farmer-italia','assemblage23-italia','mesh-italia','sandra-music-italia','thebirthdaymassacre-italia','ville-valo-him-heartagram-italia','felix-marc-italia','chrom-italia','the-last-dance-italia','rammstein-italia','rammstein-archivio-sonoro','laura-branigan-italia','sarah-brightman-italia','lacuna-coil-italia']
           shutil.copy2('index.html',site/'index.html')
           for folder in folders:
               if Path(folder).exists(): shutil.copytree(folder,site/folder,dirs_exist_ok=True,ignore=shutil.ignore_patterns('.github','README.md','*.zip'))
