@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Offline safeguards for the Music Archives Italia twelve-artist hub."""
+"""Offline safeguards for the Music Archives Italia thirteen-artist hub."""
 import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTISTS = 12
+ARTISTS = 13
 
 class Hrefs(HTMLParser):
     def __init__(self):
@@ -80,7 +80,7 @@ def main():
             missing.append(f"workflow does not include {dirname}")
     if missing:
         raise SystemExit("\n".join(missing))
-    print("PASS: twelve archive directories, links, manifest, homepage and deploy overlay.")
+    print("PASS: thirteen archive directories, links, manifest, homepage and deploy overlay.")
 
 if __name__ == "__main__":
     main()
