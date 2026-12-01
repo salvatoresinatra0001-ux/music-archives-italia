@@ -17,6 +17,7 @@ on:
       - 'scripts/**'
       - 'laura-branigan-italia/**'
       - 'sarah-brightman-italia/**'
+      - 'lacuna-coil-italia/**'
       - '.github/workflows/validate-atlas.yml'
   workflow_dispatch:
 permissions:
