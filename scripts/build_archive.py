@@ -9,14 +9,14 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ("mylene-farmer-italia", "assemblage23-italia", "mesh-italia",
          "sandra-music-italia", "thebirthdaymassacre-italia",
-         "ville-valo-him-heartagram-italia")
+         "ville-valo-him-heartagram-italia", "laura-branigan-italia", "sarah-brightman-italia")
 KINDS = {"album", "ep", "single", "compilation", "live", "remix", "other"}
 STATUS = {"verified", "pending"}
 
 def validate(data):
     assert data["schema_version"] == "1.0", "Unsupported schema version"
     artists = data["artists"]
-    assert isinstance(artists, list) and len(artists) == 6
+    assert isinstance(artists, list) and len(artists) == len(SLUGS)
     assert {a["id"] for a in artists} == set(SLUGS), "Artist manifest mismatch"
     for artist in artists:
         assert artist["path"] == artist["id"]

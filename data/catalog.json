@@ -50,6 +50,255 @@
       "release_records": [],
       "source_records": [],
       "review_status": "pending-source-verification"
+    },
+    {
+      "id": "laura-branigan-italia",
+      "name": "Laura Branigan",
+      "path": "laura-branigan-italia",
+      "source_records": [
+        {
+          "id": "bio",
+          "title": "Biografia ufficiale",
+          "url": "https://laurabraniganonline.com/biography"
+        },
+        {
+          "id": "disc",
+          "title": "Discografia ufficiale",
+          "url": "https://laurabraniganonline.com/discography"
+        }
+      ],
+      "release_records": [
+        {
+          "id": "album-1",
+          "title": "Branigan",
+          "kind": "album",
+          "year": 1982,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-2",
+          "title": "Branigan 2",
+          "kind": "album",
+          "year": 1983,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-3",
+          "title": "Self Control",
+          "kind": "album",
+          "year": 1984,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-4",
+          "title": "Hold Me",
+          "kind": "album",
+          "year": 1985,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-5",
+          "title": "Touch",
+          "kind": "album",
+          "year": 1987,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-6",
+          "title": "Laura Branigan",
+          "kind": "album",
+          "year": 1990,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-7",
+          "title": "Over My Heart",
+          "kind": "album",
+          "year": 1993,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        }
+      ],
+      "review_status": "selected-official-sources"
+    },
+    {
+      "id": "sarah-brightman-italia",
+      "name": "Sarah Brightman",
+      "path": "sarah-brightman-italia",
+      "source_records": [
+        {
+          "id": "bio",
+          "title": "Biografia ufficiale",
+          "url": "https://sarahbrightman.com/biography/"
+        },
+        {
+          "id": "disc",
+          "title": "Discografia ufficiale",
+          "url": "https://sarahbrightman.com/media/discography/"
+        }
+      ],
+      "release_records": [
+        {
+          "id": "album-1",
+          "title": "The Trees They Grow So High",
+          "kind": "album",
+          "year": 1988,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-2",
+          "title": "As I Came of Age",
+          "kind": "album",
+          "year": 1990,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-3",
+          "title": "Dive",
+          "kind": "album",
+          "year": 1993,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-4",
+          "title": "Fly",
+          "kind": "album",
+          "year": 1995,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-5",
+          "title": "Timeless / Time to Say Goodbye",
+          "kind": "album",
+          "year": 1997,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-6",
+          "title": "Eden",
+          "kind": "album",
+          "year": 1998,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-7",
+          "title": "La Luna",
+          "kind": "album",
+          "year": 2000,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-8",
+          "title": "Harem",
+          "kind": "album",
+          "year": 2003,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-9",
+          "title": "Symphony",
+          "kind": "album",
+          "year": 2008,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-10",
+          "title": "A Winter Symphony",
+          "kind": "album",
+          "year": 2008,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-11",
+          "title": "Dreamchaser",
+          "kind": "album",
+          "year": 2013,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        },
+        {
+          "id": "album-12",
+          "title": "Hymn",
+          "kind": "album",
+          "year": 2018,
+          "verification": "verified",
+          "source_ids": [
+            "bio",
+            "disc"
+          ]
+        }
+      ],
+      "review_status": "selected-official-sources"
     }
   ]
 }

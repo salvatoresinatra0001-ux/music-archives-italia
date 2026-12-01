@@ -1,7 +1,7 @@
 {
   "version": "20.0",
   "editor": "Salvatore Sinatra",
-  "generated": "2026-10-16",
+  "generated": "2026-12-01",
   "notice": "Independent editorial hub; directories verified in repository default branch. Linked media may have unverified reuse rights.",
   "projects": [
     {
@@ -83,6 +83,22 @@
       "independent_repository": "rammstein-italia",
       "asset_migration_permitted": false,
       "review_status": "editorial-review-required"
+    },
+    {
+      "id": "laura",
+      "name": "Laura Branigan",
+      "portal_directory": "laura-branigan-italia",
+      "independent_repository": null,
+      "asset_migration_permitted": false,
+      "review_status": "selected-official-sources"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah Brightman",
+      "portal_directory": "sarah-brightman-italia",
+      "independent_repository": null,
+      "asset_migration_permitted": false,
+      "review_status": "selected-official-sources"
     }
   ]
 }
