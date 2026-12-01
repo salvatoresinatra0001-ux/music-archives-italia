@@ -29,7 +29,7 @@ def check_links(page):
             continue
         link_path = unquote(parsed.path)
         if link_path.startswith("/music-archives-italia/"):
-            link_path = link_path.removeprefix("/music-archives-italia/")
+            link_path = "/" + link_path.removeprefix("/music-archives-italia/")
         dest = ((ROOT / link_path.lstrip("/")) if link_path.startswith("/") else (page.parent / link_path)).resolve()
         if not dest.is_relative_to(ROOT.resolve()):
             missing.append(f"outside repository: {ref}")
@@ -51,13 +51,13 @@ def main():
     for p in projects:
         if not (ROOT / p["portal_directory"] / "index.html").is_file():
             missing.append(f"missing portal: {p['portal_directory']}")
-    for path in ("atlante/index.html", "index.html"):
+    for path in ("atlante/index.html", "index.html", "archivi/index.html"):
         missing.extend(f"{path}: {msg}" for msg in check_links(ROOT / path))
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     assert 'href="atlante/"' in home, "Homepage has no atlas navigation"
     app = (ROOT / "assets/site.js").read_text(encoding="utf-8")
     styles = (ROOT / "assets/editorial.css").read_text(encoding="utf-8")
-    assert "assets/site.js" in home, "Homepage has no shared interactions"
+    assert "assets/home.css" in home and ".archive-visual img" in home, "Homepage is missing dedicated styles or image fallback"
     assert "/music-archives-italia/assets/site.js" in (ROOT / "atlante/index.html").read_text(encoding="utf-8"), "Atlas has no shared interactions"
     assert "mai-theme" in app and "archive-search" in app and "metaKey" in app, "Shared interactions are incomplete"
     assert 'data-theme="light"' in styles and "prefers-reduced-motion" in styles, "Theme or motion accessibility styles are missing"
@@ -66,7 +66,7 @@ def main():
     stream_data = json.loads((ROOT / "data/streaming.json").read_text(encoding="utf-8"))
     assert len(stream_data["artists"]) == 10, "Expected ten existing embedded-player profiles"
     for slug in ("laura-branigan-italia", "sarah-brightman-italia"):
-        for page in (ROOT / slug).glob("*.html"):
+        for page in (ROOT / slug).rglob("*.html"):
             # catalogo.html is generated only in the deployment artifact.
             missing.extend(f"{slug}/{page.name}: {msg}" for msg in check_links(page) if msg != "missing target catalogo.html")
     assert all((ROOT / slug / "favicon.svg").is_file() for slug in stream_data["artists"]), "Missing artist favicon"

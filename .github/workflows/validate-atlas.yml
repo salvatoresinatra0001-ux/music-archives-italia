@@ -8,6 +8,16 @@ on:
       - 'scripts/**'
       - '.github/workflows/**'
       - '**/index.html'
+  push:
+    branches: [main]
+    paths:
+      - 'atlante/**'
+      - 'data/**'
+      - 'index.html'
+      - 'scripts/**'
+      - 'laura-branigan-italia/**'
+      - 'sarah-brightman-italia/**'
+      - '.github/workflows/validate-atlas.yml'
   workflow_dispatch:
 permissions:
   contents: read
