@@ -7,6 +7,8 @@ on:
       - 'music-archives-italia-v13.1-GITHUB-PAGES-REPOSITORY-PRONTO.zip'
       - 'heartagram-italia/**'
       - 'assets/**'
+      - 'laura-branigan-italia/**'
+      - 'sarah-brightman-italia/**'
       - 'archivi/**'
       - 'data/**'
       - 'scripts/**'
@@ -64,7 +66,7 @@ jobs:
           from pathlib import Path
           import shutil
           site=Path('_site')
-          folders=['archivi','assets','data','atlante','heartagram-italia','mylene-farmer-italia','assemblage23-italia','mesh-italia','sandra-music-italia','thebirthdaymassacre-italia','ville-valo-him-heartagram-italia','felix-marc-italia','chrom-italia','the-last-dance-italia','rammstein-italia','rammstein-archivio-sonoro']
+          folders=['archivi','assets','data','atlante','heartagram-italia','mylene-farmer-italia','assemblage23-italia','mesh-italia','sandra-music-italia','thebirthdaymassacre-italia','ville-valo-him-heartagram-italia','felix-marc-italia','chrom-italia','the-last-dance-italia','rammstein-italia','rammstein-archivio-sonoro','laura-branigan-italia','sarah-brightman-italia']
           shutil.copy2('index.html',site/'index.html')
           for folder in folders:
               if Path(folder).exists(): shutil.copytree(folder,site/folder,dirs_exist_ok=True,ignore=shutil.ignore_patterns('.github','README.md','*.zip'))
@@ -72,6 +74,7 @@ jobs:
           required.extend(str(p) for p in Path('archivi').glob('*/index.html'))
           for folder in folders:
               if folder not in ('assets','archivi','data'): required.append(folder+'/index.html')
+              if folder in ('laura-branigan-italia','sarah-brightman-italia'): required.extend([folder+'/'+page for page in ('biografia.html','discografia.html','singoli.html','cronologia.html','approfondimenti.html','collaborazioni.html','galleria.html','fonti.html')])
               if folder == 'rammstein-archivio-sonoro': required.extend([folder+'/discografia.html',folder+'/fonti.html',folder+'/favicon.svg'])
               if folder in ('mylene-farmer-italia','assemblage23-italia','mesh-italia','sandra-music-italia','thebirthdaymassacre-italia','ville-valo-him-heartagram-italia'): required.extend([folder+'/profilo.html',folder+'/discografia.html',folder+'/ricerca.html'])
           missing=[p for p in required if not (site/p).is_file()]
