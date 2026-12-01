@@ -299,6 +299,136 @@
         }
       ],
       "review_status": "selected-official-sources"
+    },
+    {
+      "id": "lacuna-coil-italia",
+      "name": "Lacuna Coil",
+      "path": "lacuna-coil-italia",
+      "source_records": [
+        {
+          "id": "official",
+          "title": "Lacuna Coil — sito ufficiale",
+          "url": "https://lacunacoil.com/"
+        },
+        {
+          "id": "musicbrainz",
+          "title": "MusicBrainz — Lacuna Coil",
+          "url": "https://musicbrainz.org/artist/6fea1339-260c-40fe-bb7a-ace5c8438955"
+        }
+      ],
+      "release_records": [
+        {
+          "id": "lc-album-1",
+          "title": "In a Reverie",
+          "kind": "album",
+          "year": 1999,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-2",
+          "title": "Unleashed Memories",
+          "kind": "album",
+          "year": 2001,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-3",
+          "title": "Comalies",
+          "kind": "album",
+          "year": 2002,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-4",
+          "title": "Karmacode",
+          "kind": "album",
+          "year": 2006,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-5",
+          "title": "Shallow Life",
+          "kind": "album",
+          "year": 2009,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-6",
+          "title": "Dark Adrenaline",
+          "kind": "album",
+          "year": 2012,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-7",
+          "title": "Broken Crown Halo",
+          "kind": "album",
+          "year": 2014,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-8",
+          "title": "Delirium",
+          "kind": "album",
+          "year": 2016,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-9",
+          "title": "Black Anima",
+          "kind": "album",
+          "year": 2019,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        },
+        {
+          "id": "lc-album-10",
+          "title": "Sleepless Empire",
+          "kind": "album",
+          "year": 2025,
+          "verification": "editorial-curated",
+          "source_ids": [
+            "official",
+            "musicbrainz"
+          ]
+        }
+      ],
+      "review_status": "editorial-curated"
     }
   ]
 }
