@@ -99,6 +99,14 @@
       "independent_repository": null,
       "asset_migration_permitted": false,
       "review_status": "selected-official-sources"
+    },
+    {
+      "id": "lacuna",
+      "name": "Lacuna Coil",
+      "portal_directory": "lacuna-coil-italia",
+      "independent_repository": null,
+      "asset_migration_permitted": false,
+      "review_status": "editorial-curated"
     }
   ]
 }
