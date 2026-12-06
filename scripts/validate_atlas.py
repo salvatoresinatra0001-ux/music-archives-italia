@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Offline safeguards for the Music Archives Italia thirteen-artist hub."""
+"""Offline safeguards for the Music Archives Italia fourteen-artist hub."""
 import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTISTS = 13
+ARTISTS = 14
 
 class Hrefs(HTMLParser):
     def __init__(self):
@@ -65,7 +65,7 @@ def main():
     assert atlas.count('class="artist-card"') == ARTISTS
     stream_data = json.loads((ROOT / "data/streaming.json").read_text(encoding="utf-8"))
     assert len(stream_data["artists"]) == 10, "Expected ten existing embedded-player profiles"
-    for slug in ("laura-branigan-italia", "sarah-brightman-italia"):
+    for slug in ("laura-branigan-italia", "sarah-brightman-italia", "informatik-italia"):
         for page in (ROOT / slug).rglob("*.html"):
             # catalogo.html is generated only in the deployment artifact.
             missing.extend(f"{slug}/{page.name}: {msg}" for msg in check_links(page) if msg != "missing target catalogo.html")
@@ -80,7 +80,7 @@ def main():
             missing.append(f"workflow does not include {dirname}")
     if missing:
         raise SystemExit("\n".join(missing))
-    print("PASS: thirteen archive directories, links, manifest, homepage and deploy overlay.")
+    print("PASS: fourteen archive directories, links, manifest, homepage and deploy overlay.")
 
 if __name__ == "__main__":
     main()
