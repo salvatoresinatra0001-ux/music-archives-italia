@@ -9,7 +9,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ("mylene-farmer-italia", "assemblage23-italia", "mesh-italia",
          "sandra-music-italia", "thebirthdaymassacre-italia",
-         "ville-valo-him-heartagram-italia", "laura-branigan-italia", "sarah-brightman-italia", "lacuna-coil-italia")
+         "ville-valo-him-heartagram-italia", "laura-branigan-italia", "sarah-brightman-italia", "lacuna-coil-italia", "informatik-italia")
 KINDS = {"album", "ep", "single", "compilation", "live", "remix", "other"}
 STATUS = {"verified", "pending", "editorial-curated"}
 
@@ -60,17 +60,17 @@ def page(artist):
 <title>Catalogo strutturato | {name}</title>
 <link rel="stylesheet" href="../assets/editorial.css"></head>
 <body><header class="top"><div class="wrap nav"><a class="brand" href="../index.html">MUSIC ARCHIVES ITALIA</a>
-<nav class="links"><a href="./">Home</a><a href="discografia.html">Discografia</a>
-<a href="singoli.html">Brani</a><a href="collaborazioni.html">Collaborazioni</a>
-<a href="ricerca.html">Fonti</a></nav></div></header>
+<nav class="links"><a href="./">Home</a><a href="{'./#discografia' if artist['id'] == 'informatik-italia' else 'discografia.html'}">Discografia</a>
+<a href="{'./#wonder' if artist['id'] == 'informatik-italia' else 'singoli.html'}">Brani</a><a href="{'./#din' if artist['id'] == 'informatik-italia' else 'collaborazioni.html'}">Collaborazioni</a>
+<a href="{'./#fonti' if artist['id'] == 'informatik-italia' else 'ricerca.html'}">Fonti</a></nav></div></header>
 <main id="contenuto"><section class="hero"><div class="wrap"><p class="eyebrow">Archivio dati / v3.0</p>
 <h1>Catalogo strutturato</h1><p class="lead">{name}</p></div></section>
 <section class="section"><div class="wrap content"><h2>Pubblicazioni indicizzate</h2>{table}
 <p class="note">Le schede documentate richiedono almeno una fonte identificabile.
 La pagina distingue le informazioni verificate dalle registrazioni in attesa di controllo.
 Non rappresenta una discografia completa.</p>
-<a class="cta" href="discografia.html">Discografia editoriale →</a>
-<a class="cta" href="ricerca.html">Metodo e fonti →</a></div></section></main>
+<a class="cta" href="{'./#discografia' if artist['id'] == 'informatik-italia' else 'discografia.html'}">Discografia editoriale →</a>
+<a class="cta" href="{'./#fonti' if artist['id'] == 'informatik-italia' else 'ricerca.html'}">Metodo e fonti →</a></div></section></main>
 <footer class="footer"><div class="wrap">© 2026 Salvatore Sinatra · Archivio indipendente non ufficiale.</div></footer></body></html>"""
 
 
