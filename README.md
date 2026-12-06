@@ -2,9 +2,9 @@
 
 **Curatela editoriale:** Salvatore Sinatra · progetto indipendente, non ufficiale.
 
-[**Atlante dei dieci archivi**](https://salvatoresinatra0001-ux.github.io/music-archives-italia/atlante/) · [Home](https://salvatoresinatra0001-ux.github.io/music-archives-italia/) · [Catalogo v20 (JSON)](data/ecosistema-v20.json)
+[**Atlante dei quattordici archivi**](https://salvatoresinatra0001-ux.github.io/music-archives-italia/atlante/) · [Home](https://salvatoresinatra0001-ux.github.io/music-archives-italia/) · [Catalogo v20 (JSON)](data/ecosistema-v20.json)
 
-## 1. I dieci archivi nel portale
+## 1. I quattordici archivi nel portale
 
 | Artista | Sezione |
 |---|---|
@@ -18,6 +18,10 @@
 | CHROM | [Archivio CHROM](chrom-italia/) |
 | The Last Dance | [Archivio The Last Dance](the-last-dance-italia/) |
 | Rammstein | [Archivio Rammstein](rammstein-italia/) |
+| Laura Branigan | [Archivio](laura-branigan-italia/) |
+| Sarah Brightman | [Archivio](sarah-brightman-italia/) |
+| Lacuna Coil | [Archivio](lacuna-coil-italia/) |
+| Informatik | [World of Wonder](informatik-italia/) |
 
 ## 2. Edizioni indipendenti
 
