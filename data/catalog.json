@@ -429,6 +429,103 @@
         }
       ],
       "review_status": "editorial-curated"
+    },
+    {
+      "id": "informatik-italia",
+      "name": "Informatik",
+      "path": "informatik-italia",
+      "source_records": [
+        {
+          "id": "label",
+          "title": "Metropolis Records",
+          "url": "https://www.metropolis-records.com/artist/informatik"
+        },
+        {
+          "id": "bandcamp",
+          "title": "Informatik Bandcamp",
+          "url": "https://informatikofficial.bandcamp.com/"
+        }
+      ],
+      "release_records": [
+        {
+          "id": "inf-1",
+          "year": 1995,
+          "title": "Direct Memory Access",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-2",
+          "year": 1998,
+          "title": "Syntax",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-3",
+          "year": 2002,
+          "title": "Nymphomatik",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-4",
+          "year": 2005,
+          "title": "Re:Vision",
+          "kind": "compilation",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-5",
+          "year": 2008,
+          "title": "Beyond",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-6",
+          "year": 2009,
+          "title": "Arena",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-7",
+          "year": 2013,
+          "title": "Playing With Fire",
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "label",
+            "bandcamp"
+          ]
+        }
+      ],
+      "review_status": "editorial-curated"
     }
   ]
 }
