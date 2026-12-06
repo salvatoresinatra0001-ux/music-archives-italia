@@ -1,7 +1,7 @@
 {
   "version": "20.0",
   "editor": "Salvatore Sinatra",
-  "generated": "2026-12-01",
+  "generated": "2026-12-06",
   "notice": "Independent editorial hub; directories verified in repository default branch. Linked media may have unverified reuse rights.",
   "projects": [
     {
@@ -104,6 +104,14 @@
       "id": "lacuna",
       "name": "Lacuna Coil",
       "portal_directory": "lacuna-coil-italia",
+      "independent_repository": null,
+      "asset_migration_permitted": false,
+      "review_status": "editorial-curated"
+    },
+    {
+      "id": "informatik",
+      "name": "Informatik",
+      "portal_directory": "informatik-italia",
       "independent_repository": null,
       "asset_migration_permitted": false,
       "review_status": "editorial-curated"
