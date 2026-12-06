@@ -482,7 +482,7 @@
         },
         {
           "id": "inf-4",
-          "year": 2005,
+          "year": 2004,
           "title": "Re:Vision",
           "kind": "compilation",
           "verification": "editorial-curated",
@@ -521,6 +521,36 @@
           "verification": "editorial-curated",
           "source_ids": [
             "label",
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-direct-memory-access-v20",
+          "title": "Direct Memory Access v2.0",
+          "year": 1997,
+          "kind": "album",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-come-together",
+          "title": "Come Together",
+          "year": 2009,
+          "kind": "single",
+          "verification": "editorial-curated",
+          "source_ids": [
+            "bandcamp"
+          ]
+        },
+        {
+          "id": "inf-how-long",
+          "title": "How Long",
+          "year": 2013,
+          "kind": "single",
+          "verification": "editorial-curated",
+          "source_ids": [
             "bandcamp"
           ]
         }
